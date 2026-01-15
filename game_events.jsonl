@@ -1,0 +1,6 @@
+{"timestamp": "18:29:39.379", "elapsed_s": 5, "frame": 332, "type": "asteroid_shot"}
+{"timestamp": "18:29:39.379", "elapsed_s": 5, "frame": 332, "type": "asteroid_split"}
+{"timestamp": "18:29:42.069", "elapsed_s": 8, "frame": 502, "type": "asteroid_shot"}
+{"timestamp": "18:29:42.069", "elapsed_s": 8, "frame": 502, "type": "asteroid_split"}
+{"timestamp": "18:29:42.355", "elapsed_s": 8, "frame": 520, "type": "asteroid_shot"}
+{"timestamp": "18:29:47.779", "elapsed_s": 13, "frame": 856, "type": "player_hit"}
